@@ -216,6 +216,17 @@
       </div>
     </div>
   </div>
+
+  <div class="row mt-5">
+    <div class="col-12">
+      <h2>Watch the Read-Along Playlist</h2>
+      <p class="mb-3">A video read-along of <em>The Yoga Sūtras of Patañjali</em>, chapter by chapter.</p>
+      <div class="ratio ratio-16x9 mb-3" style="max-width: 720px;">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLcm5dzeRgSCI" title="The Yoga Sūtras of Patañjali – Read-Along Playlist" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <p><a href="https://www.youtube.com/playlist?list=PLcm5dzeRgSCI" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary">Watch on YouTube</a></p>
+    </div>
+  </div>
 </section>
 
 @include('partials.footer')
